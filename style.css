@@ -1,0 +1,225 @@
+
+* {
+    font-family: Arial, sans-serif;
+    font-size: 14px; 
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    padding: 0; 
+    overflow-x: hidden;
+}
+
+
+header {
+    width: 100%; 
+    height: 50px; 
+    display: flex;
+    justify-content: flex-end; 
+    padding: 5px 30px; 
+    align-items: center; 
+}
+
+
+header nav {
+    display: flex; 
+    justify-content: flex-end; 
+    align-items: center; 
+    gap: 18px; 
+}
+
+
+a {
+    text-decoration: none; 
+    color: black;
+}
+
+
+main {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    min-height: 70vh;
+    gap: 20px;
+}
+
+
+.img {
+    width: 300px; 
+    height: 240px;
+    object-fit: contain; 
+    margin: 0 auto; 
+}
+
+
+.faca-login {
+    background-color: #0b57d0;
+    color: #fff;
+    border-radius: 30px;
+    padding: 8px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.faca-login:hover {
+    background-color: #084c9b; 
+}
+
+input {
+    width: 600px; 
+    height: 40px; 
+    font-size: 18px; 
+    padding-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 25px; 
+    outline: none; 
+    transition: border-color 0.3s ease; 
+}
+
+input:focus {
+    border-color: #0b57d0; 
+}
+
+
+.barra-pesquisa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #474747; 
+    border-radius: 25px; 
+    cursor: pointer; 
+    margin-top: 0px;
+    width: 600px; 
+}
+
+
+.lupa {
+    width: 20px; 
+    height: 20px; 
+    margin: 0 10px; 
+}
+
+
+.borda0 {
+    border: 0px solid transparent; 
+}
+
+
+.center-container {
+    flex-grow: 1; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+    text-align: center; 
+}
+
+
+.brasil {
+    border-bottom: 1px solid #ddd; 
+    padding: 15px 30px; 
+    background-color: #f7f8f9; 
+}
+
+.brasil a {
+    text-decoration: none; 
+    color: #222;
+    cursor: auto;
+}
+
+
+footer {
+    width: 100%; 
+    background-color: #f7f8f9; 
+    margin-top: 95px; 
+    padding: 10px 0; 
+    border-top: 1px solid #dadce0; 
+}
+
+
+.links {
+    display: flex; 
+    justify-content: space-between; 
+    padding: 20px 30px; 
+}
+
+
+.links1 {
+    display: flex;
+    gap: 20px; 
+}
+
+
+.links1 a {
+    text-decoration: none; 
+    color: #222;
+}
+
+
+.links1 a:hover {
+    text-decoration: underline; 
+}
+
+
+button {
+    margin: 10px;
+    padding: 10px 20px; 
+    font-size: 14px; 
+    cursor: pointer;
+    background-color: #f7f8f9; 
+    border-radius: 4px; 
+    border: none; 
+    transition: background-color 0.3s ease; 
+}
+
+
+button:hover {
+    background-color: #f1f3f4; 
+}
+
+
+@media (max-width: 768px) {
+    .img {
+        width: 200px; 
+    }
+
+    input, .barra-pesquisa {
+        width: 80%; 
+    }
+
+    button {
+        width: 80%; 
+        font-size: 16px;
+    }
+
+    header nav {
+        padding: 10px 20px;
+        gap: 10px; 
+    }
+}
+
+
+@media (max-width: 480px) {
+    .img {
+        width: 140px; 
+        height: 90px;
+    }
+
+    input, .barra-pesquisa {
+        width: 90%; 
+    }
+
+    button {
+        width: 80%;
+        font-size: 14px;
+    }
+
+    * {
+        font-size: 12px; 
+    }
+}
+
